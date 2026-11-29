@@ -1,0 +1,73 @@
+{
+  "schema": 2,
+  "date": "2026-11-29",
+  "digest_id": "01372d9754962da8",
+  "projects": [
+    {
+      "id": "1474588528",
+      "name": "Red2076-arch/waifu2x-image-upscaler-windows",
+      "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+      "stars": 1116,
+      "category": "机器学习",
+      "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+      "description_zh": "由Vulkan GPU加速和ncnn神经网络为Windows提供动力的自由AI图像升级器和相片解码器.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 592,
+      "observed_days": 1
+    },
+    {
+      "id": "1433367790",
+      "name": "ngocanhnckh/renderlint",
+      "url": "https://github.com/ngocanhnckh/renderlint",
+      "stars": 813,
+      "category": "AI 编程",
+      "description": "Lint the rendered UI: catches overflowing text, low contrast, overlaps, broken responsive layouts, emoji icons and more in any web framework. Built for AI coding agents.",
+      "description_zh": "将已渲染的UI : 捕获出溢出文本, 低对比度, 重叠, 破碎的应答版式, 为AI编码代理所建.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 125,
+      "observed_days": 1
+    },
+    {
+      "id": "1322269767",
+      "name": "beautifulrem/forge-neo-remi",
+      "url": "https://github.com/beautifulrem/forge-neo-remi",
+      "stars": 1065,
+      "category": "图像 / 视频",
+      "description": "Forge Neo Remi: an Anima-first Stable Diffusion WebUI built on Forge Neo, with a fast Gradio-free React UI, a persistent job queue and a REST API. Anima 2B / 2.9B / 3.8B, LoRA, ControlNet, SDXL, Flux.",
+      "description_zh": "Forge Neo Remi:一个Anima-First稳定分化的WebUI在Forge Neo上所建,拥有快活的Gradio无回放UI,持续的工作队列和REST API. Anima 2B / 2.9B / 3.8B, 洛拉, ControlNet, SDXL, Flux.",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 325,
+      "observed_days": 1
+    },
+    {
+      "id": "287463830",
+      "name": "microsoft/qlib",
+      "url": "https://github.com/microsoft/qlib",
+      "stars": 50672,
+      "category": "AI 智能体",
+      "description": "Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://github.com/microsoft/RD-Agent to automate R&D process.",
+      "description_zh": "Qlib是一个面向AI的Quant投资平台,旨在用AI技术增强Quant研究的能力,从探索想法到实施出品. Qlib支持多种ML建模模式,包括受监督的学习,市场动态建模,和RL,现在配备了https://github.com/microsoft/RD-Agent,使研发过程自动化.",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 36,
+      "observed_days": 1
+    },
+    {
+      "id": "1161163182",
+      "name": "tinyhumansai/openhuman",
+      "url": "https://github.com/tinyhumansai/openhuman",
+      "stars": 42932,
+      "category": "AI 智能体",
+      "description": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
+      "description_zh": "最快,最便宜,效率最高的开源代理牵引. 运行500多名智能体 在10VPS。",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 33,
+      "observed_days": 1
+    }
+  ],
+  "updates": []
+}
