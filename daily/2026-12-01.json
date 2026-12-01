@@ -1,0 +1,73 @@
+{
+  "schema": 2,
+  "date": "2026-12-01",
+  "digest_id": "2d52fad5ebe973e0",
+  "projects": [
+    {
+      "id": "1181982220",
+      "name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "stars": 31512,
+      "category": "AI 智能体",
+      "description": "Make Any Website into CLI & Use your logged-in browser by AI agent. ",
+      "description_zh": "由 AI 智能体将任何网站创建为 CLI 并使用您的登录浏览器 。",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 120,
+      "observed_days": 1
+    },
+    {
+      "id": "1200204014",
+      "name": "brycewang-stanford/Auto-Empirical-Research-Skills",
+      "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+      "stars": 5357,
+      "category": "AI 智能体",
+      "description": "🔬 A curated collection of 23,000+ agent skills for empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖8大社会科学学科的实证研究。CoPaper.AI 20分钟完成一篇可复现的规范实证论文，并支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP.",
+      "description_zh": "| 精选 23,000+ AI Agent 技能库，覆盖8大社会科学学科的实证研究。 CoPaper.AI 20分钟完成一篇可复现的规范实证论文，并支持用户上传 Skills。",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 155,
+      "observed_days": 1
+    },
+    {
+      "id": "931950959",
+      "name": "liyupi/ai-guide",
+      "url": "https://github.com/liyupi/ai-guide",
+      "stars": 22538,
+      "category": "AI 编程",
+      "description": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cursor / Claude Code / TRAE / Codex / Copilot）、AI 开发框架教程（Spring AI / LangChain）、AI 产品变现指南，帮你快速掌握 AI 技术，走在时代前沿。本项目为开源文档 aiguide，已升级为鱼皮 AI 导航网站",
+      "description_zh": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cursor / Claude Code / TRAE / Codex / Copilot）、AI 开发框架教程（Spring AI / LangChain）、AI 产品变现指南，帮你快速掌握 AI 技术，走在时代前沿。 本项目为开源文档 aiguide，已升级为鱼皮 AI 导航网站",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 55,
+      "observed_days": 1
+    },
+    {
+      "id": "268163609",
+      "name": "qdrant/qdrant",
+      "url": "https://github.com/qdrant/qdrant",
+      "stars": 35806,
+      "category": "机器学习",
+      "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",
+      "description_zh": "Qdrant - 为下一代AI提供高性能,大规模矢量数据库和矢量搜索引擎. 也可在云中查阅https://cloud.qdrant.io/。",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 42,
+      "observed_days": 1
+    },
+    {
+      "id": "1415870680",
+      "name": "NB-Corp/gpt-with-taste",
+      "url": "https://github.com/NB-Corp/gpt-with-taste",
+      "stars": 961,
+      "category": "AI 编程",
+      "description": "Make GPT-6.2 (Sol & Astra) speak plain human language and ship tasteful code — standing prompt + runtime Steer hooks for Codex, Cursor, Claude Code, Grok Build, Kiki & 7 more harnesses.",
+      "description_zh": "使GPT-6.2(Sol & Astra)能说出平凡的人类语言并有船味的代码——站立即时+跑跑道导钩,用于Codex,Cursor,Claude Code,Grok Build,Kiki等7个多的牵引.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 55,
+      "observed_days": 1
+    }
+  ],
+  "updates": []
+}
