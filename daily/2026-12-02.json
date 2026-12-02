@@ -1,0 +1,81 @@
+{
+  "schema": 2,
+  "date": "2026-12-02",
+  "digest_id": "f146e41b17793737",
+  "projects": [
+    {
+      "id": "1351289337",
+      "name": "scenario-labs/blender-plugin",
+      "url": "https://github.com/scenario-labs/blender-plugin",
+      "stars": 1558,
+      "category": "AI 智能体",
+      "description": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later.",
+      "description_zh": "Blender的情景:在景点的AI图像,视频,3D和PBR材料,外加本地的MCP服务器供代理. Blender 5.0+扩展,GPL-3.0-或-later.",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 396,
+      "observed_days": 1
+    },
+    {
+      "id": "839428333",
+      "name": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "stars": 13864,
+      "category": "AI 智能体",
+      "description": "Build voice agents with open-source models",
+      "description_zh": "以开源模式构建语音代理",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 47,
+      "observed_days": 1
+    },
+    {
+      "id": "974186260",
+      "name": "sansan0/TrendRadar",
+      "url": "https://github.com/sansan0/TrendRadar",
+      "stars": 64012,
+      "category": "大模型工具",
+      "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
+      "description_zh": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！ 聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。 AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。 支持 Docker，数据本地/云端自持。 集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 29,
+      "observed_days": 1
+    },
+    {
+      "id": "828119367",
+      "name": "yamadashy/repomix",
+      "url": "https://github.com/yamadashy/repomix",
+      "stars": 29563,
+      "category": "大模型工具",
+      "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.",
+      "description_zh": "QQ Repomix是一个强大的工具,可以将你的整个寄存器装入一个单一的,易懂的AI文件. 适合您需要向大语言模型(LLMs)或其他AI工具,如克劳德,ChatGPT,DeepSeek,Perplexity,双子座,Gemma,Llama,Grok等提供代码库时的完美.",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 27,
+      "observed_days": 1
+    }
+  ],
+  "updates": [
+    {
+      "id": "1048065319",
+      "name": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "stars": 121197,
+      "category": "AI 编程",
+      "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "description_zh": "每届代理都持续上下文 – 抓住代理在会话中所做的一切,用AI压缩,并在未来会话中注入相关的上下文. 与Claude Code, OpenClaw, Codex, 双子座, Hermes, 副驾驶, OpenCode + More合作",
+      "reason": "发布大版本 v17.2.0",
+      "new_project": false,
+      "growth": null,
+      "observed_days": null,
+      "update": true,
+      "release_note_zh": "自动复读堆栈 - 打开《我的作品》的《评论堆栈》 来刷新您的智能体制作的文件 公布的可达到的目标 以及等待你决定的请求 Claude-Mem从已经录制的作品中加入了卡片. - 打开保存它或跟随任何一位观众公布的链接的工人的俘获文件。 Codex会话可以提供确认的文件. 连接到远程工人的智能体会用文件名和版本发送文件卡,同时将本地文件及其路径保存在源机器上. - 允许工作视图共享、审查卡和您的见闻、保存和后续行为",
+      "release": {
+        "tag": "v17.2.0",
+        "url": "https://github.com/thedotmack/claude-mem/releases/tag/v17.2.0",
+        "published": "2026-12-02"
+      }
+    }
+  ]
+}
