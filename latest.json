@@ -1,81 +1,73 @@
 {
   "schema": 2,
-  "date": "2026-12-03",
-  "digest_id": "6b5ac95b50bda663",
+  "date": "2026-12-04",
+  "digest_id": "b53b8b0d48bb9df0",
   "projects": [
     {
-      "id": "1452733335",
-      "name": "fengyiqicoder/awesome-fable-5.2",
-      "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
-      "stars": 1812,
-      "category": "生成式 AI",
-      "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 277 live works (every link checked) + 164 video demos, each with a GIF preview and creator credit. Updated daily.",
-      "description_zh": "游戏,3D世界和网页都是用克劳德·Fable 5.2构建的,你实际上可以打开——277个现场作品(每个链接都检查过)+164个视频演示,每个都带有GIF预览和创建者信用. 每日更新。",
-      "reason": "近期创建，值得发现的新项目",
-      "new_project": true,
-      "growth": 81,
-      "observed_days": 1
-    },
-    {
-      "id": "1467276066",
-      "name": "wzc520pyfm/open-intelligent-ui",
-      "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
-      "stars": 216,
-      "category": "大模型工具",
-      "description": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
-      "description_zh": "没有组件目录的智能Generative UI——该模型在UI SDK和DESIGN.md上建立页面.",
-      "reason": "近期创建，值得发现的新项目",
-      "new_project": true,
-      "growth": 49,
-      "observed_days": 1
-    },
-    {
-      "id": "1471039351",
-      "name": "IgorAherne/Spellcast3d",
-      "url": "https://github.com/IgorAherne/Spellcast3d",
-      "stars": 276,
-      "category": "生成式 AI",
-      "description": "Generate high-quality 3D assets. Fast \"image->3d->retopo->texture\" pipeline. For game devs with 8GB+ vram",
-      "description_zh": "生成高质量的3D资产. 快速\"图像->3d->retopo->纹理\"管道. 对于带有 8GB+ vram 的游戏 devs",
-      "reason": "近期创建，值得发现的新项目",
-      "new_project": true,
-      "growth": 39,
-      "observed_days": 1
-    },
-    {
-      "id": "1165324947",
-      "name": "agentscope-ai/QwenPaw",
-      "url": "https://github.com/agentscope-ai/QwenPaw",
-      "stars": 38417,
+      "id": "1452175380",
+      "name": "simplexai-labs/linger",
+      "url": "https://github.com/simplexai-labs/linger",
+      "stars": 6011,
       "category": "AI 智能体",
-      "description": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
-      "description_zh": "您的个人AI助理; 容易安装, 部署在您自己的机器或云上; 支持多个聊天应用程序, 并具有易于扩展的能力 。",
+      "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+      "description_zh": "Linger是一个开源的个人代理 运行在你的PC。 我们的目标是通过高效的模型-harness联合设计,将强大的本地AI带到日常电脑上,从而打破Big Tech对AI的控制,让每个人都可以自己运行。",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 136,
+      "observed_days": 1
+    },
+    {
+      "id": "1369386589",
+      "name": "WeWorker/WeWorker",
+      "url": "https://github.com/WeWorker/WeWorker",
+      "stars": 1006,
+      "category": "AI 智能体",
+      "description": "Open-source desktop AI agent that takes real actions on websites — 33 adapters for mail, shopping, social, and more.",
+      "description_zh": "开放源代码桌面AI 智能体,在网站上采取真实行动——33个适配器用于邮件,购物,社交等等.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 204,
+      "observed_days": 1
+    },
+    {
+      "id": "262296122",
+      "name": "PaddlePaddle/PaddleOCR",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "stars": 93713,
+      "category": "知识库 / RAG",
+      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+      "description_zh": "将任何 PDF 或图像文档转换为您的AI 的结构化数据 。 一个强大的轻量级OCR工具箱,可以弥合图像/PDF和LLMS之间的差距. 支持100+语言.",
       "reason": "近期仍活跃，已获得较多关注",
       "new_project": false,
-      "growth": 42,
+      "growth": 2513,
+      "observed_days": 49
+    },
+    {
+      "id": "953521037",
+      "name": "DayuanJiang/next-ai-draw-io",
+      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+      "stars": 37346,
+      "category": "AI 编程",
+      "description": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
+      "description_zh": "通过和AI聊天来绘制和编辑draw.io图. Web应用,桌面应用,以及一个用于Claude Code,Cursor,Codex和VS Code的MCP服务器.",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 28,
+      "observed_days": 1
+    },
+    {
+      "id": "1218208502",
+      "name": "zenstory-ai/oh-story-claudecode",
+      "url": "https://github.com/zenstory-ai/oh-story-claudecode",
+      "stars": 9126,
+      "category": "AI 编程",
+      "description": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
+      "description_zh": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 40,
       "observed_days": 1
     }
   ],
-  "updates": [
-    {
-      "id": "909213664",
-      "name": "TauricResearch/TradingAgents",
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "stars": 124444,
-      "category": "大模型工具",
-      "description": "TradingAgents: Towards Agentic Finance Research",
-      "description_zh": "贸易代理商:走向代理金融研究",
-      "reason": "发布大版本 v1.0.1",
-      "new_project": false,
-      "growth": null,
-      "observed_days": null,
-      "update": true,
-      "release_note_zh": "固定时间 - 计划模式:PDF报告显示了你问的问题,在计划时加上了什么,而不是\"完成计划\". - 报告:报告以答复为开头;一路上编写的进展情况说明被忽略。 - 价格历史:跨度2月29日的一年窗口不再被拒绝. - 关联性:仅三个共享日期的回报被拒绝,而不是报告为完美的+1或-1;最少四个日期。 - API密钥:保存密钥通过提供者的名字确认(\"Stored the Tauric API密钥\"). +++ 已添加 - 价格历史:二、三和四",
-      "release": {
-        "tag": "v1.0.1",
-        "url": "https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.1",
-        "published": "2026-11-25"
-      }
-    }
-  ]
+  "updates": []
 }
