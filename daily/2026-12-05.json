@@ -1,0 +1,73 @@
+{
+  "schema": 2,
+  "date": "2026-12-05",
+  "digest_id": "38898517530140b9",
+  "projects": [
+    {
+      "id": "1477611577",
+      "name": "xuliang2024/wechat-notify-agent",
+      "url": "https://github.com/xuliang2024/wechat-notify-agent",
+      "stars": 418,
+      "category": "AI 编程",
+      "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+      "description_zh": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 160,
+      "observed_days": 1
+    },
+    {
+      "id": "1383187182",
+      "name": "100yenadmin/hermes-plan-mode",
+      "url": "https://github.com/100yenadmin/hermes-plan-mode",
+      "stars": 577,
+      "category": "AI 智能体",
+      "description": "Plan mode for Hermes Agent: it explores read-only and writes a plan, and its edit tools stay blocked until you approve.",
+      "description_zh": "Hermes Agent的计划模式:它探索只读并写一个计划,其编辑工具被屏蔽,直到你批准.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 233,
+      "observed_days": 1
+    },
+    {
+      "id": "805155266",
+      "name": "CherryHQ/cherry-studio",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "stars": 54138,
+      "category": "AI 智能体",
+      "description": "Your AI workspace for models, agents, and productivity.",
+      "description_zh": "你的人工智能为模型、代理和生产力提供工作空间。",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 41,
+      "observed_days": 1
+    },
+    {
+      "id": "778431525",
+      "name": "microsoft/graphrag",
+      "url": "https://github.com/microsoft/graphrag",
+      "stars": 36843,
+      "category": "知识库 / RAG",
+      "description": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
+      "description_zh": "基于图表的模块化检索增强生成系统(RAG)",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 26,
+      "observed_days": 1
+    },
+    {
+      "id": "843222",
+      "name": "scikit-learn/scikit-learn",
+      "url": "https://github.com/scikit-learn/scikit-learn",
+      "stars": 68482,
+      "category": "机器学习",
+      "description": "scikit-learn: machine learning in Python",
+      "description_zh": "scikit-learn: Python 的机器学习",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 24,
+      "observed_days": 1
+    }
+  ],
+  "updates": []
+}
