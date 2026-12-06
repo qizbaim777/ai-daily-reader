@@ -1,0 +1,81 @@
+{
+  "schema": 2,
+  "date": "2026-12-06",
+  "digest_id": "e9f0d54466aba788",
+  "projects": [
+    {
+      "id": "1451867290",
+      "name": "weavon/weavon",
+      "url": "https://github.com/weavon/weavon",
+      "stars": 635,
+      "category": "知识库 / RAG",
+      "description": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
+      "description_zh": "空降Pandoc 3.13 替换在安全的Rust. 129种格式,Lua 5.4, 引用proc, 嵌入式PDF 1.7, RAG culter, 语义diff, lint, 和 Web Assembly.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 376,
+      "observed_days": 1
+    },
+    {
+      "id": "1469563197",
+      "name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "stars": 623,
+      "category": "AI 智能体",
+      "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+      "description_zh": "LLM代理的生物信号导增强学习:离线有机神经录制作为哥多特生存游戏中的政策投入,配对评价.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 60,
+      "observed_days": 1
+    },
+    {
+      "id": "678526156",
+      "name": "marimo-team/marimo",
+      "url": "https://github.com/marimo-team/marimo",
+      "stars": 23928,
+      "category": "机器学习",
+      "description": "A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor.",
+      "description_zh": "Python的被动笔记本——运行可复制的实验,用SQL查询,作为脚本执行,作为app部署,用git版本. 贮为纯皮松. 全靠现代的AI本土编辑.",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 35,
+      "observed_days": 1
+    },
+    {
+      "id": "292374787",
+      "name": "stas00/ml-engineering",
+      "url": "https://github.com/stas00/ml-engineering",
+      "stars": 19800,
+      "category": "大模型工具",
+      "description": "Machine Learning Engineering Open Book",
+      "description_zh": "机器学习工程打开本",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 25,
+      "observed_days": 1
+    }
+  ],
+  "updates": [
+    {
+      "id": "1385896447",
+      "name": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "stars": 94807,
+      "category": "AI 智能体",
+      "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+      "description_zh": "为 dsh 提供模型接入的插件。作者介绍称，安装后无需注册或填写 API Key，即可使用 DeepSeek、Kimi 等模型。",
+      "reason": "发布大版本 v3.0.0",
+      "new_project": false,
+      "growth": null,
+      "observed_days": null,
+      "update": true,
+      "release_note_zh": "## 3.0.0 — 扩展市场现在真的能装了 **2.9.x 装不上任何市场包。 ** 宿主只读 `registry.json`（17 条 legacy 条目），而 product 候选是把 snapshot 恢复进 runtime 的 —— `packages.*` 在整个进程生命周期里都返回 `CANDIDATE_INSTALL_NOT_READY`。 市场里 137 个原生包用户一个都装不上。 - 原生索引优先读取，legacy registry 作为 fallback - 内置包和市场的包走**同一个 installation store**，所以装/更新/回滚/卸载是同一套操作 - 官方源随内置源一起带上 —— 只带内置源的话控制台只会列出随包的 22 个，市场里 137 个对用户仍然不可见 - provider 集改读实时 runtime，装/停包立刻反映到模型目录 顺带修两个真 bug： - **黑洞镜像会挂死整次 refresh**：TCP 连上但对方从不发 ServerHello 时，`tls.connect` 既不发 `error` 也不发 `close`，握手 promise 永远 pending，一个死镜像挂住整次刷新而不是花掉一次超时。 这正是国内网络的常见形态。 - 默认 grant 只批准第一个内置源，加第二个源后 legac",
+      "release": {
+        "tag": "v3.0.0",
+        "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.0.0",
+        "published": "2026-12-05"
+      }
+    }
+  ]
+}
