@@ -1,81 +1,73 @@
 {
   "schema": 2,
-  "date": "2026-12-07",
-  "digest_id": "03bc6417f1163a7a",
+  "date": "2026-12-08",
+  "digest_id": "f9f6a651f79ea4f4",
   "projects": [
     {
-      "id": "1483664307",
-      "name": "okimesem1983/blender-ai-mcp-addon",
-      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-      "stars": 1576,
-      "category": "AI 编程",
-      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-      "description_zh": "Blender的AI助手和MCP服务器:视觉聊天,场景工具,多代理工作流程. 与ChatGPT/GPT,克劳德,双子座,奥拉马,OpenCode合作. Blender AI addon,3D,bpy Python脚本的副驾驶,MCP集成.",
-      "reason": "近期创建，值得发现的新项目",
-      "new_project": true,
-      "growth": 584,
-      "observed_days": 1
-    },
-    {
-      "id": "1471018789",
-      "name": "andrewngcanton-gif/MCP-SuperAssistant-G",
-      "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
-      "stars": 510,
-      "category": "AI 编程",
-      "description": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
-      "description_zh": "将双子网 & Google AI Studio通过MCP变成本地编码代理——读/编辑本地项目,运行命令,以及循环工具自动调用. 用WebCodex & RTK支持增强MCP超级助理叉.",
-      "reason": "近期创建，值得发现的新项目",
-      "new_project": true,
-      "growth": 182,
-      "observed_days": 1
-    },
-    {
-      "id": "1477778752",
-      "name": "Donglai-Wang/scholar-board",
-      "url": "https://github.com/Donglai-Wang/scholar-board",
-      "stars": 456,
+      "id": "1485412935",
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "stars": 2397,
       "category": "AI 智能体",
-      "description": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
-      "description_zh": "懂你课程的 AI 学习副驾",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "description_zh": "游戏-任何东西:游戏游戏. 学习任何东西",
       "reason": "近期创建，值得发现的新项目",
       "new_project": true,
-      "growth": 120,
+      "growth": 1682,
       "observed_days": 1
     },
     {
-      "id": "1152014383",
-      "name": "ArcReel/ArcReel",
-      "url": "https://github.com/ArcReel/ArcReel",
-      "stars": 7243,
+      "id": "575321313",
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "stars": 19827,
       "category": "AI 智能体",
-      "description": "AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道具资产、分镜、视频和剪映草稿，支持跨镜头一致性、多供应商与费用追踪 | Self-hosted AI video workspace for stories, storyboards and short-form video production",
-      "description_zh": "AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道具资产、分镜、视频和剪映草稿，支持跨镜头一致性、多供应商与费用追踪",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "description_zh": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g.",
       "reason": "近期仍活跃，已获得较多关注",
       "new_project": false,
-      "growth": 127,
+      "growth": 388,
+      "observed_days": 1
+    },
+    {
+      "id": "1448777132",
+      "name": "Gentleman-Programming/gentle-shell-gpui",
+      "url": "https://github.com/Gentleman-Programming/gentle-shell-gpui",
+      "stars": 378,
+      "category": "AI 编程",
+      "description": "Gentle Shell desktop app: a native Rust + GPUI workspace for AI coding agents, with tiling panes, terminals, Git, generative UI and an in-app browser. macOS, Windows and Linux. Powered by Gentle AI and Organic Driven Development (ODD).",
+      "description_zh": "Gentle Shell桌面应用:一个原生的Rust + GPUI工作空间,用于AI编码代理,有t板板,终端,Git,基因UI和一个内应用浏览器. macOS, Windows 和 Linux. 互联网档案馆的存檔,存档日期2011-09-02. 由Gentle AI和有机驱动开发(ODD)提供动力.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 187,
+      "observed_days": 1
+    },
+    {
+      "id": "1457879608",
+      "name": "allswebtech/hoprig",
+      "url": "https://github.com/allswebtech/hoprig",
+      "stars": 371,
+      "category": "AI 编程",
+      "description": "Hoprig sets up a computer for Claude Code and OpenCode, puts every session on one dashboard, also on a phone, and moves it to another provider at a usage limit.",
+      "description_zh": "Hoprig为Claude Code和OpenCode设置了一台计算机,将每个会话放在一个仪表板上,也放在一个电话上,并按使用限制移动到另一个提供者.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 117,
+      "observed_days": 1
+    },
+    {
+      "id": "1117470788",
+      "name": "ombharatiya/ai-system-design-guide",
+      "url": "https://github.com/ombharatiya/ai-system-design-guide",
+      "stars": 4887,
+      "category": "知识库 / RAG",
+      "description": "AI system design guide for engineers building production AI systems and evals.",
+      "description_zh": "AI系统设计指南,用于工程师建筑生产AI系统和evals.",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 77,
       "observed_days": 1
     }
   ],
-  "updates": [
-    {
-      "id": "1429601047",
-      "name": "wici-ai/inferssd",
-      "url": "https://github.com/wici-ai/inferssd",
-      "stars": 1216,
-      "category": "大模型工具",
-      "description": "Run models larger than your RAM or VRAM by streaming MoE experts from SSD. Built on llama.cpp.",
-      "description_zh": "通过流传SSD的MOE专家运行大于你的RAM或VRAM的模型. 建于lama.cpp上.",
-      "reason": "发布大版本 261205.520",
-      "new_project": false,
-      "growth": null,
-      "observed_days": null,
-      "update": true,
-      "release_note_zh": "### 安装或升级 在macOS或Linux上: 嘘 卷曲-fsSL https://github.com/wici-ai/infersd/releases/download/261205.520/install.sh |sh ``` 在Windows上,在PowerShell中: 权壳 https://github.com/wici-ai/infersd/releases/download/261205.520/install.ps1 |iex(英语:iex). ``` 运行相同的命令升级. 下载的模型被保存. # 改变什么 # *服务器:在推论闲置时先填充客户端前缀(# 534) * ci:通过修订(# 592)释放早先的主要承诺 * cpu: 修复 SVE 预设的 FMA 尾积和 F16 缩放环(# 593) * ggml, 引擎: 添加隐含的运行",
-      "release": {
-        "tag": "261205.520",
-        "url": "https://github.com/wici-ai/inferssd/releases/tag/261205.520",
-        "published": "2026-12-05"
-      }
-    }
-  ]
+  "updates": []
 }
