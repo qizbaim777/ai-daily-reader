@@ -1,81 +1,73 @@
 {
   "schema": 2,
-  "date": "2026-12-10",
-  "digest_id": "4fc2f99c1f73b69d",
+  "date": "2026-12-11",
+  "digest_id": "3645e82e896036ac",
   "projects": [
     {
-      "id": "1486392858",
-      "name": "liebridunin1973/meshmuse",
-      "url": "https://github.com/liebridunin1973/meshmuse",
-      "stars": 1416,
-      "category": "大模型工具",
-      "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-      "description_zh": "Blender的AI助手和MCP桥:与本地或云模型聊天,在你的场景中构建对象,材料和灯光,让外部AI客户端连接.",
-      "reason": "近期创建，值得发现的新项目",
-      "new_project": true,
-      "growth": 629,
-      "observed_days": 1
-    },
-    {
-      "id": "1483042315",
-      "name": "aporiafox/AI-Xue",
-      "url": "https://github.com/aporiafox/AI-Xue",
-      "stars": 774,
-      "category": "大模型工具",
-      "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-      "description_zh": "AI的基础(‘AI学》/AI-Xue')——自由阅读高中AI & LLM数学教科书(Typst + 交互式实验室). 英国卷. 2 (71p, 20 bounds) + 中国卷. 1–2 (178p) (英语). Text CC BY-NC-SA 4.0; Typst主题和脚本MIT.",
-      "reason": "近期创建，值得发现的新项目",
-      "new_project": true,
-      "growth": 74,
-      "observed_days": 1
-    },
-    {
-      "id": "1451242298",
-      "name": "yungSNAT/reformed-agent",
-      "url": "https://github.com/yungSNAT/reformed-agent",
-      "stars": 529,
+      "id": "1489850156",
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "stars": 1684,
       "category": "AI 智能体",
-      "description": "Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.",
-      "description_zh": "改造后代理:一个没有Python或Node.js运行的Hermes代理的Rust端口.",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "description_zh": "0-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 钻机, Physics, 本地ARKit 52 隐私面部跟踪, 5-语言桌面和移动 UI + Agent Skill)",
       "reason": "近期创建，值得发现的新项目",
       "new_project": true,
-      "growth": 146,
+      "growth": 1307,
       "observed_days": 1
     },
     {
-      "id": "1486012502",
-      "name": "Future-Proof-DS/mlops-for-data-scientists",
-      "url": "https://github.com/Future-Proof-DS/mlops-for-data-scientists",
-      "stars": 112,
-      "category": "机器学习",
-      "description": "Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to production: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidently.",
-      "description_zh": "数据科学家免费MLOPS课程. 从笔记本到制作的5个部分的手动迷你课程:uv,FastAPI,Docker,MLflow,GitHub Actions和Evidently.",
+      "id": "1483717271",
+      "name": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "stars": 868,
+      "category": "AI 智能体",
+      "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+      "description_zh": "把任何存储器都纳米化成纳米 一半的代码,并保存所有(选定的)行为. Discord:https://discord.com/invite/dfVuTAB4GD 互联网档案馆的存檔,存档日期2014-12-21.",
       "reason": "近期创建，值得发现的新项目",
       "new_project": true,
-      "growth": 49,
+      "growth": 162,
+      "observed_days": 1
+    },
+    {
+      "id": "1441104149",
+      "name": "ShinMegamiBoson/lookatmyquant",
+      "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
+      "stars": 933,
+      "category": "大模型工具",
+      "description": "Quantization compiler and Apple Silicon (MLX/Swift) + NVIDIA CUDA runtimes for trellis-quantized LLMs, flash-split mobile models, Turbo4 speculative decoding, and local Sentinel monitors",
+      "description_zh": "Quantization编译器和苹果硅(MLX/Swift)+NVIDIA CUDA运行时间用于trellis-quantized LLM,闪分移动模型,Turbo4投机解码,以及本地Sentinel显示器",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 111,
+      "observed_days": 1
+    },
+    {
+      "id": "1477761073",
+      "name": "DicSeek/gemlatch",
+      "url": "https://github.com/DicSeek/gemlatch",
+      "stars": 224,
+      "category": "AI 编程",
+      "description": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理",
+      "description_zh": "把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 90,
+      "observed_days": 1
+    },
+    {
+      "id": "1479105237",
+      "name": "l0K1ngg/how-to-train-your-gpt-zh",
+      "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+      "stars": 686,
+      "category": "大模型工具",
+      "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+      "description_zh": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 28,
       "observed_days": 1
     }
   ],
-  "updates": [
-    {
-      "id": "1024554267",
-      "name": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 269685,
-      "category": "AI 智能体",
-      "description": "The agent that grows with you",
-      "description_zh": "一个“与你一同成长”的 AI 智能体。",
-      "reason": "发布大版本 v1.0.0",
-      "new_project": false,
-      "growth": null,
-      "observed_days": null,
-      "update": true,
-      "release_note_zh": "[注] > 以免责测试方式发布:`Full CI 管道/ Python tests / e2e' (测试-harness reds,产品路径核实:核心双子座e2e 期望移动到google插件的供应商(在 #166103中删除);一次性元目录-更新eregress flake(#166114);Windows x64 in-app更新成功并重新启动,然后使用读取一个空的旧安装文件夹(#166115;arm64腿通过),由@teknium1放弃) > 以免责测试发布:`Windows签名-包装接受(x64, https://hermes-assets.nousresearch.com/releases/tag/rc.3-... / 包装(开放应用)” (试验机)",
-      "release": {
-        "tag": "v1.0.0",
-        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
-        "published": "2026-12-08"
-      }
-    }
-  ]
+  "updates": []
 }
