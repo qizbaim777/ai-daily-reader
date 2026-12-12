@@ -1,0 +1,81 @@
+{
+  "schema": 2,
+  "date": "2026-12-12",
+  "digest_id": "7646dea1ca41366f",
+  "projects": [
+    {
+      "id": "1491559010",
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "stars": 4985,
+      "category": "大模型工具",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "description_zh": "你自己的未经审查的人工智能 在你的电脑或电话。 一个命令检查你的设备, 选择最好的排名模型,安装和调制它在奥拉马。 免费 离线 私人",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 3801,
+      "observed_days": 1
+    },
+    {
+      "id": "1488346047",
+      "name": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "stars": 936,
+      "category": "AI 智能体",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "description_zh": "睡觉时花掉你剩下的AI标志 将笔记中的想法变成项目",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 205,
+      "observed_days": 1
+    },
+    {
+      "id": "1016323751",
+      "name": "google/langextract",
+      "url": "https://github.com/google/langextract",
+      "stars": 39676,
+      "category": "大模型工具",
+      "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
+      "description_zh": "一个Python库,用于使用LLMS从无结构文本中提取结构化信息,具有精确的源定位和交互式可视化.",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 125,
+      "observed_days": 1
+    },
+    {
+      "id": "600596928",
+      "name": "LibreChat-AI/LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "stars": 48119,
+      "category": "AI 智能体",
+      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+      "description_zh": "开源自办AI平台. 统一访问OpenAI,克劳德,双子座,DeepSeek,本地型号 & 更多. 功能代理,Subagents,MCP,技能,Artiffacts,代码解释器,网络搜索,内存,项目,排位聊天,代理频道,多式联运,语音和图像生成,以及安全的多用户访问. 每个AI为每个人。",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 45,
+      "observed_days": 1
+    }
+  ],
+  "updates": [
+    {
+      "id": "1201173969",
+      "name": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "stars": 126224,
+      "category": "AI 编程",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "description_zh": "为什么用很多代币 当很少代币做骗局。 Skill + 编码代理的本地代理:答案更短,工具输出更小,每个原始可回收.",
+      "reason": "发布大版本 v5.1.0",
+      "new_project": false,
+      "growth": null,
+      "observed_days": null,
+      "update": true,
+      "release_note_zh": "Caveman 5.1.0 硬化 \"trim-2 \" ,代用前缀钉,和 \" caveman_retrive \" 恢复,跨越真正的多回合编码和知识工作会议——用确定性经核实的遗漏摘要切断不必要的恢复循环,多语种/UI/SQL/HCL/diff/Prose单元集合,以及失败开放的逐字记录码回落。 通过一个新的可复制的32项任务包罗克劳德守则基准(`Claude-sonnet-5-5 ' ,Direct vs Caveman, 失败的完整文件审查以及所有恢复电话),卡夫曼将会议总费用削减了**42.9++(`1.6615 → 9.9482'),会议输入符号削减了**16.3++(`2 447 108 '",
+      "release": {
+        "tag": "v5.1.0",
+        "url": "https://github.com/JuliusBrussee/caveman/releases/tag/v5.1.0",
+        "published": "2026-11-30"
+      }
+    }
+  ]
+}
