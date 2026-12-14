@@ -1,0 +1,81 @@
+{
+  "schema": 2,
+  "date": "2026-12-14",
+  "digest_id": "6349d796608ff12a",
+  "projects": [
+    {
+      "id": "1493468849",
+      "name": "hejingzhouai/geminidock",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "stars": 685,
+      "category": "AI 编程",
+      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "description_zh": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 248,
+      "observed_days": 1
+    },
+    {
+      "id": "1263497845",
+      "name": "Hithink-Tech-Org/Financial-API",
+      "url": "https://github.com/Hithink-Tech-Org/Financial-API",
+      "stars": 5495,
+      "category": "AI 智能体",
+      "description": "同花顺官方 A股金融数据服务，提供股票实时行情、历史行情、财务报表、指数、板块、涨停等数据，适用于 AI Agent、量化研究和应用开发，支持 API、MCP、CLI 和 Python。Official Tonghuashun (HiThink) A-share financial data service providing real-time and historical stock market data, financial statements, indices, sectors and limit-up data for AI agents, quantitative research and application development.",
+      "description_zh": "同花顺官方 A股金融数据服务，提供股票实时行情、历史行情、财务报表、指数、板块、涨停等数据，适用于 AI Agent、量化研究和应用开发，支持 API、MCP、CLI 和 Python。",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 296,
+      "observed_days": 1
+    },
+    {
+      "id": "1492304675",
+      "name": "priyankavergadia/fde-cookbook",
+      "url": "https://github.com/priyankavergadia/fde-cookbook",
+      "stars": 140,
+      "category": "AI 智能体",
+      "description": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
+      "description_zh": "如何成为1%的前置部署工程师:30个AI系统设计配有可操作应用程序的配方(每天1个,12月1-30日),加上客户技能代码不会教你.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 68,
+      "observed_days": 1
+    },
+    {
+      "id": "541798154",
+      "name": "Unstructured-IO/unstructured",
+      "url": "https://github.com/Unstructured-IO/unstructured",
+      "stars": 15898,
+      "category": "大模型工具",
+      "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
+      "description_zh": "将文档无心地转换为结构化数据。 无结构化是将复杂文档转化为语言模型的干净,结构化格式的开源ETL解决方案. 访问我们的网站,了解更多关于我们企业级平台的产品,用于生产级工作流程、分层、浓缩、分块和嵌入。",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 47,
+      "observed_days": 1
+    }
+  ],
+  "updates": [
+    {
+      "id": "1134426800",
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "stars": 51457,
+      "category": "AI 编程",
+      "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description_zh": "3000+可重复使用的Claude Code,Codex,Cursor和双子座CLI的AI 智能体技能. AAS Core增加了本地目录发现,代理主选择和计划预览. CLI,MCP和插件.",
+      "reason": "发布大版本 v22.3.0",
+      "new_project": false,
+      "growth": null,
+      "observed_days": null,
+      "update": true,
+      "release_note_zh": "^ [22.3.0] - 2026-12-13 - \"游戏开发,动画和可靠自动化\" 该目录从3,475个技能增长到3,778个技能. 本版新增了303个指南并修改了684个现有指南,并新增了用于构建游戏,制作动画并检查命令行工具的工作流程. 新技能 - 探索288游戏和动画指南,涵盖贝维系统,人物行为,Blender场景,可访问运动和帧时间等主题. - 计划用`3d-science-shorts ' 进行科学解说,并使用授权声音制作VoxCPM2的当地解说。 - 检查一吉的两端",
+      "release": {
+        "tag": "v22.3.0",
+        "url": "https://github.com/sickn33/agentic-awesome-skills/releases/tag/v22.3.0",
+        "published": "2026-12-13"
+      }
+    }
+  ]
+}
