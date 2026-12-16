@@ -1,0 +1,81 @@
+{
+  "schema": 2,
+  "date": "2026-12-16",
+  "digest_id": "89ceba708b9b01cc",
+  "projects": [
+    {
+      "id": "1482049523",
+      "name": "sarvarbekabdupattoyev/dictator-win",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "stars": 1297,
+      "category": "AI 智能体",
+      "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "description_zh": "Windows的开源Hermes AI 智能体. Control apps,文件和Chrome,在被隔离的多克中运行,通过Telegram发送任务,并用互动图来探索\"深内存\".",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 468,
+      "observed_days": 1
+    },
+    {
+      "id": "1473762585",
+      "name": "Gradiated/grad",
+      "url": "https://github.com/Gradiated/grad",
+      "stars": 1039,
+      "category": "大模型工具",
+      "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+      "description_zh": "面向开发者的开源后培训堆栈. 培训、评估和船舶任务特定模式。",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 512,
+      "observed_days": 1
+    },
+    {
+      "id": "1495844566",
+      "name": "ds-kimi/keytremor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "stars": 510,
+      "category": "机器学习",
+      "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+      "description_zh": "您的MacBook可以感觉到您打的是什么:从内置运动传感器(加速计+陀螺仪)读取键盘中键. 一个浏览器游戏, 完整的评价, 和防御。",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 379,
+      "observed_days": 1
+    },
+    {
+      "id": "1487429308",
+      "name": "JJordan0C/owlr-ai",
+      "url": "https://github.com/JJordan0C/owlr-ai",
+      "stars": 589,
+      "category": "AI 编程",
+      "description": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
+      "description_zh": "观看克洛德代码和 Codex 编辑您的代码以 VS 代码直播:每次编辑重放,每个提示一个组.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 321,
+      "observed_days": 1
+    }
+  ],
+  "updates": [
+    {
+      "id": "1432967563",
+      "name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "stars": 56836,
+      "category": "AI 智能体",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "description_zh": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "reason": "发布大版本 v2.0.0",
+      "new_project": false,
+      "growth": null,
+      "observed_days": null,
+      "update": true,
+      "release_note_zh": "**手机安装：只需下载 `dsh-go-2.0.0-arm64.apk`。 `update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。 GitHub 自动生成的 Source code 是源码包，不是安装包。 ⭐ 喜欢 DSH Go 的话，给仓库点个 Star 支持一下 欢迎来到 **DSH Go `2.0.0`**！ 这是自项目诞生以来最具里程碑意义的一次大版本跨越：DSH Go 正式从「手机上的 DSH」进化为**随身多 Agent 控制台**——一套统一、丝滑的原生交互，同时驾驭 **DSH**、**Claude Code**、**Codex** 与各类 *",
+      "release": {
+        "tag": "v2.0.0",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.0.0",
+        "published": "2026-12-15"
+      }
+    }
+  ]
+}
