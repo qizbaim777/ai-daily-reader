@@ -1,0 +1,81 @@
+{
+  "schema": 2,
+  "date": "2026-12-17",
+  "digest_id": "54cf30e406ab9339",
+  "projects": [
+    {
+      "id": "1497050842",
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "stars": 18468,
+      "category": "AI 智能体",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "description_zh": "#1开源替代OpenAI Skydive. 说话,它点击。 语音+屏幕代理,用于任何模型的macOS工作.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 11652,
+      "observed_days": 1
+    },
+    {
+      "id": "1496974666",
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "stars": 2923,
+      "category": "AI 智能体",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "description_zh": "对macOS,Windows和Linux来说,OpenAI Skydive是最佳的开源替代品. 用 ChatGPT 或双子座 Live 通过语音或文本控制您的桌面, 或者用 Ollama 和 Whisper 运行下线 。",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 2042,
+      "observed_days": 1
+    },
+    {
+      "id": "1495797867",
+      "name": "Linus-Ma/CryptoPerpML",
+      "url": "https://github.com/Linus-Ma/CryptoPerpML",
+      "stars": 247,
+      "category": "机器学习",
+      "description": "Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch, walk-forward validation, event-driven backtesting, portfolio risk controls and autonomous cloud paper trading. Includes an offline replay.",
+      "description_zh": "深入学习CTA系统 密码货币永久未来。 与PyTorch进行定量研究和系统交易,走前验证,事件驱动回试,组合风险控制和自主云纸交易. 包括离线重播.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 86,
+      "observed_days": 1
+    },
+    {
+      "id": "826515105",
+      "name": "CodebuffAI/freebuff",
+      "url": "https://github.com/CodebuffAI/freebuff",
+      "stars": 14776,
+      "category": "AI 编程",
+      "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
+      "description_zh": "用于桌面,终端(CLI),浏览器,和全存储应用程序部署的免费无限AI编码代理——加上Buffy个人AI助手. 1M+开发者使用.",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 42,
+      "observed_days": 1
+    }
+  ],
+  "updates": [
+    {
+      "id": "1322269767",
+      "name": "beautifulrem/forge-neo-remi",
+      "url": "https://github.com/beautifulrem/forge-neo-remi",
+      "stars": 4034,
+      "category": "图像 / 视频",
+      "description": "A faster, Gradio-free AI image workbench built on Forge Neo with broader model support.",
+      "description_zh": "一个更快的,无格拉迪奥的AI图像工作台在Forge Neo上建造,拥有更广泛的模型支持.",
+      "reason": "首次正式发布 v0.1.0",
+      "new_project": false,
+      "growth": null,
+      "observed_days": null,
+      "update": true,
+      "release_note_zh": "雷米的α系列仍然处于早期开发阶段. 期待释放之间有所变化。 重点 重新进行最后的升级 选择从舞台上重新运行 Remi 重新使用符合更早的结果. ** 新运行** 保持相同的阶段并开始单独的历史条目. - ** 保持你的位置在画廊。 ** 新的图像出现在最新第一视图的顶端, 而您看到的图像则留在原位。 重新连接会刷新第一页, 不重新加载您浏览过的每页 。 - 更多控制力的编辑。",
+      "release": {
+        "tag": "v0.1.0",
+        "url": "https://github.com/beautifulrem/forge-neo-remi/releases/tag/v0.1.0",
+        "published": "2026-12-12"
+      }
+    }
+  ]
+}
