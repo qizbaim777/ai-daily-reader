@@ -1,0 +1,81 @@
+{
+  "schema": 2,
+  "date": "2026-12-18",
+  "digest_id": "231cff7051cc1cf4",
+  "projects": [
+    {
+      "id": "1475266930",
+      "name": "codeWithNitish01/OpenUltron",
+      "url": "https://github.com/codeWithNitish01/OpenUltron",
+      "stars": 1227,
+      "category": "大模型工具",
+      "description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
+      "description_zh": "自己的语音AI助手(\"Ultron\")用于你的PC,0. 它知道你的声音,只回答你, 不是电视或陌生人。 活神经-orb HUD,离线醒字,自由NVIDIA Nemotron/OpenRouter脑,当地Ollama倒置. 建于斯坦福的OpenJarvis上.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 310,
+      "observed_days": 1
+    },
+    {
+      "id": "1486824926",
+      "name": "mirabase/mirabase",
+      "url": "https://github.com/mirabase/mirabase",
+      "stars": 477,
+      "category": "AI 智能体",
+      "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+      "description_zh": "代理弹簧盒。 档案在,内存在外:人和AI 智能体在一个地方共享文件,知识和内存,每个代理都获得精确的上下文.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 90,
+      "observed_days": 1
+    },
+    {
+      "id": "1490907058",
+      "name": "Jonnyhlkw/muse-xkit",
+      "url": "https://github.com/Jonnyhlkw/muse-xkit",
+      "stars": 488,
+      "category": "AI 智能体",
+      "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+      "description_zh": "AI 智能体的免费,免登录的X工具包:阅读帖子和评论,以5种语言搜索X,跟踪趋势与热点列表. 没有 API 键, 没有 cookie —— 只有 Python stdlib 。",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 81,
+      "observed_days": 1
+    },
+    {
+      "id": "191820100",
+      "name": "google-ai-edge/mediapipe",
+      "url": "https://github.com/google-ai-edge/mediapipe",
+      "stars": 38217,
+      "category": "机器学习",
+      "description": "Cross-platform, customizable ML solutions for live and streaming media.",
+      "description_zh": "跨平台,可定制的ML解决方案用于直播和流媒体.",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 25,
+      "observed_days": 1
+    }
+  ],
+  "updates": [
+    {
+      "id": "740303686",
+      "name": "sgl-project/sglang",
+      "url": "https://github.com/sgl-project/sglang",
+      "stars": 39952,
+      "category": "大模型工具",
+      "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
+      "description_zh": "SGLang是大型语言模式和多模式模式的高性能服务框架.",
+      "reason": "发布大版本 v1.0.0",
+      "new_project": false,
+      "growth": null,
+      "observed_days": null,
+      "update": true,
+      "release_note_zh": "# SGLang v1.0.0 (英语). SGLang 1.0整合了通过0.5系列开发的能力,并以更明确的兼容性和升级规则开始1.x线. ** 升级时有什么变化** * ** 不支持的设置被拒绝。 ** SGLang 调整或忽略的设置, 并在 0. 5 中发出警告, 启动时失败, 或使用 4xx , 用于此发布中确定的案件 。 * ** 更清洁的接口。 ** 0.5 中的选项被删除,管理路线需要自己的钥匙。 * ** 无效请求获得4xx。 ** 在本释放中确定的案件中,在入境点被拒绝。",
+      "release": {
+        "tag": "v1.0.0",
+        "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+        "published": "2026-12-04"
+      }
+    }
+  ]
+}
