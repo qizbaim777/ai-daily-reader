@@ -1,0 +1,81 @@
+{
+  "schema": 2,
+  "date": "2026-12-19",
+  "digest_id": "115b446cdc05c1bd",
+  "projects": [
+    {
+      "id": "1498974460",
+      "name": "huizhi-ai/AI-IAM",
+      "url": "https://github.com/huizhi-ai/AI-IAM",
+      "stars": 754,
+      "category": "AI 智能体",
+      "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+      "description_zh": "企业身份、RBAC人类和AI智能体的门户管理(OIDC/JWT、Token Exchange、sk_live Keys、APISIX和MCP Gateway)",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 304,
+      "observed_days": 1
+    },
+    {
+      "id": "571613891",
+      "name": "roboflow/supervision",
+      "url": "https://github.com/roboflow/supervision",
+      "stars": 52139,
+      "category": "机器学习",
+      "description": "We write your reusable computer vision tools. 💜",
+      "description_zh": "我们写你的可重复使用的计算机视觉工具。 💜",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 57,
+      "observed_days": 1
+    },
+    {
+      "id": "1486467545",
+      "name": "felipebossolani/roadmap-engenharia-ia",
+      "url": "https://github.com/felipebossolani/roadmap-engenharia-ia",
+      "stars": 135,
+      "category": "知识库 / RAG",
+      "description": "Roadmap de Engenharia de IA em português, do backend à produção, com fontes para cada etapa",
+      "description_zh": "Engenharia de IA em Português, 做后端 à produção, com字体 para cada etapa",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 32,
+      "observed_days": 1
+    },
+    {
+      "id": "1500096522",
+      "name": "ZeeMaicee/project-blueprint",
+      "url": "https://github.com/ZeeMaicee/project-blueprint",
+      "stars": 94,
+      "category": "AI 编程",
+      "description": "Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe coding pack, phased plan, and security gates before code is written.",
+      "description_zh": "项目蓝图——OpenCode,Claude Code,Codex,cursor & Copilot的便携式代理技能(SKILL.md). 生成 14 工程 docs, AGENTS.md, 一个 21 doc 语气编码包, 分阶段计划, 以及密码写入前的安全门 。",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 26,
+      "observed_days": 1
+    }
+  ],
+  "updates": [
+    {
+      "id": "1424484225",
+      "name": "Zleap-AI/SAG-Wiki",
+      "url": "https://github.com/Zleap-AI/SAG-Wiki",
+      "stars": 2193,
+      "category": "AI 智能体",
+      "description": "A lightweight knowledge base for people and agents, with ultra fast indexing and most precise retrieval.",
+      "description_zh": "为人和智能体提供轻量级知识基础,具有超快的索引和最精确的检索.",
+      "reason": "发布大版本 v1.0.4",
+      "new_project": false,
+      "growth": null,
+      "observed_days": null,
+      "update": true,
+      "release_note_zh": "- 桌面端支持右键**重命名文件夹**。 本地文件夹改名后，索引和定时任务中的路径会自动更新，无需重新添加文件夹。 - 修复附图提问时，模型检索知识库可能导致回答中断的问题。 - 修复 Windows 发布网站和 RSS 时，无法读取 Markdown 中用相对路径引用的本地图片的问题。",
+      "release": {
+        "tag": "v1.0.4",
+        "url": "https://github.com/Zleap-AI/SAG-Wiki/releases/tag/v1.0.4",
+        "published": "2026-12-18"
+      }
+    }
+  ]
+}
