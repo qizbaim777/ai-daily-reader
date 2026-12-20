@@ -1,0 +1,68 @@
+{
+  "schema": 2,
+  "date": "2026-12-20",
+  "digest_id": "563e2e3334d4c142",
+  "projects": [
+    {
+      "id": "1449548089",
+      "name": "ersinkoc/phonebox",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "stars": 18434,
+      "category": "AI 编程",
+      "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
+      "description_zh": "将一款旧的Android手机转换为桌面面板和触控甲板,用于Windows,Linux和macOS:超过160个部件和35个PC Stats的模板,AI编码配额和会话,媒体,智能家用和自动化,使用25种语言. USB或配对Wi-Fi;没有根,没有账号,没有云.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 245,
+      "observed_days": 1
+    },
+    {
+      "id": "1500150563",
+      "name": "web-casa/divemakeup",
+      "url": "https://github.com/web-casa/divemakeup",
+      "stars": 1044,
+      "category": "AI 智能体",
+      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "description_zh": "开源~30 MB Go替代OpenAI Skydive为macOS 14+,Windows & Linux——实时语音,点击屏幕注释,默认只读 BYOK(Quen,双子活,OpenAI,Ollama)和MCP.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 278,
+      "observed_days": 1
+    },
+    {
+      "id": "1473841698",
+      "name": "StanislavV01/pdfctx",
+      "url": "https://github.com/StanislavV01/pdfctx",
+      "stars": 882,
+      "category": "AI 智能体",
+      "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+      "description_zh": "AI 智能体的文档检索(PDF,Word,PowerPoint,HTML). 与PageIndex(97%)相同的Financial Bench精度,索引时没有LLM;本地MCP服务器,~50ms搜索.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 145,
+      "observed_days": 1
+    }
+  ],
+  "updates": [
+    {
+      "id": "1330417082",
+      "name": "WhiteTowerAI/ohmygame",
+      "url": "https://github.com/WhiteTowerAI/ohmygame",
+      "stars": 6541,
+      "category": "AI 编程",
+      "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
+      "description_zh": "与AI制作游戏的开源工作室. 你自己的单人游戏工作室 所有你需要做的游戏 AI,在一个应用程序。 游戏画布. 自己拿钥匙来",
+      "reason": "首次正式发布 v0.0.0-beta.6.2",
+      "new_project": false,
+      "growth": null,
+      "observed_days": null,
+      "update": true,
+      "release_note_zh": "++ 已经添加 - **Skill Studio & Sandbox Lab**:在独立的 Studio工作空间创建和提升技能(`omg new-kind technology ' ,**Skills Q-Mine 与 AI**一起创建),内含 \" SKILL.md \" 编辑、活信使预算、 \" omg技能检查 \" 、零接下 \" 按需 \" 全球模式、`.claude/技能 \" 的采用,以及用于A/B测试的孤立的清洁室Sandbox Lab;插件工作室现在以Studio专用的Dev范围(`om internal dev-studio ' )开始,升级的作者技能。 (#1906由@dogxii出道;#1903由@dogxii出道). - **反重力图像**:通过反重力CLI生成零边角成本图像(`反重力')",
+      "release": {
+        "tag": "v0.0.0-beta.6.2",
+        "url": "https://github.com/WhiteTowerAI/ohmygame/releases/tag/v0.0.0-beta.6.2",
+        "published": "2026-12-18"
+      }
+    }
+  ]
+}
