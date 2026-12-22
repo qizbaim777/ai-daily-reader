@@ -1,0 +1,81 @@
+{
+  "schema": 2,
+  "date": "2026-12-22",
+  "digest_id": "221451e13dbf1003",
+  "projects": [
+    {
+      "id": "1503702522",
+      "name": "Sudhendra/pretrain-index",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "stars": 1641,
+      "category": "AI 智能体",
+      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "description_zh": "Markdown-First培训前知识库 & lite-graph:354个规格,1 450个边缘,24个前沿实验室舰队,1 104个现场核查来源,REST/Scalar API & MCP",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 780,
+      "observed_days": 1
+    },
+    {
+      "id": "1490733056",
+      "name": "HyunSeob/droidpod",
+      "url": "https://github.com/HyunSeob/droidpod",
+      "stars": 767,
+      "category": "AI 智能体",
+      "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+      "description_zh": "给你的人工智能智能体一个真正的电话。 将备用的Android转换成远程MCP服务器——一个APK,没有PC,没有root.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 136,
+      "observed_days": 1
+    },
+    {
+      "id": "1491020673",
+      "name": "hg552/magpie-armor",
+      "url": "https://github.com/hg552/magpie-armor",
+      "stars": 769,
+      "category": "AI 编程",
+      "description": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
+      "description_zh": "装甲: 快速硬化、 拒绝重试和可选的 magpie / OpenCode 最佳 N 供应商插件",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 73,
+      "observed_days": 1
+    },
+    {
+      "id": "1504124340",
+      "name": "zhu-j-faceonlive/diffusers.js",
+      "url": "https://github.com/zhu-j-faceonlive/diffusers.js",
+      "stars": 141,
+      "category": "图像 / 视频",
+      "description": "Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork.",
+      "description_zh": "diffuses.js:与WebGPU在浏览器中的AI图像,视频和音乐生成. 集成指南,可运行实例和现场演示. 非官方社区叉.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 79,
+      "observed_days": 1
+    }
+  ],
+  "updates": [
+    {
+      "id": "1147866277",
+      "name": "openBitFun/OpenBitFun",
+      "url": "https://github.com/openBitFun/OpenBitFun",
+      "stars": 4847,
+      "category": "AI 编程",
+      "description": "OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond software development.",
+      "description_zh": "OpenBitFun结合了用Rust写成的高性能代理运行时间和一个抛光桌面应用程序. 它将具有开放的通用能力的代码代理深度配对,用于软件开发以外的工作.",
+      "reason": "发布大版本 v2.0.0-preview",
+      "new_project": false,
+      "growth": null,
+      "observed_days": null,
+      "update": true,
+      "release_note_zh": "□ 下载 |系统 |桌面应用 |命令行(CLI) | | | | • 苹果硅(M系列,arm64) * 英特尔(x64) QQ Windows ^ x64 → 安装器 (.exe) → CLI (.zip) → + Linux → x64(x86_64) → 桌面(.tar.gz) → [CLI]",
+      "release": {
+        "tag": "v2.0.0-preview",
+        "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v2.0.0-preview",
+        "published": "2026-12-17"
+      }
+    }
+  ]
+}
