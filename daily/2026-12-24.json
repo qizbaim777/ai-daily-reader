@@ -1,0 +1,68 @@
+{
+  "schema": 2,
+  "date": "2026-12-24",
+  "digest_id": "7382f46fa74b0520",
+  "projects": [
+    {
+      "id": "1504593201",
+      "name": "qybaihe/skyphone",
+      "url": "https://github.com/qybaihe/skyphone",
+      "stars": 977,
+      "category": "AI 智能体",
+      "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+      "description_zh": "与你的Android手机交谈:一个单位的Rust CLI,将您的手机屏幕流到ChatGPT的Skydive实时计算机使用引擎通过WebRTC,并实时执行语音或文本命令.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 188,
+      "observed_days": 1
+    },
+    {
+      "id": "1498891528",
+      "name": "yushu-ing/MacOverseas",
+      "url": "https://github.com/yushu-ing/MacOverseas",
+      "stars": 1457,
+      "category": "大模型工具",
+      "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
+      "description_zh": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。 中文/日本語/EN)",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 91,
+      "observed_days": 1
+    },
+    {
+      "id": "1495498613",
+      "name": "kiteretsu903/codex-please-stop-overdefending",
+      "url": "https://github.com/kiteretsu903/codex-please-stop-overdefending",
+      "stars": 183,
+      "category": "AI 编程",
+      "description": "997-word AGENTS.md / CLAUDE.md prompt stopping harmful over-defensive code across GPT-6.3 Astra, GPT-6.1 Sol, and Claude Opus 5.5 (proved on benchmark)",
+      "description_zh": "997-word AGENTS.md / CLAUDE.md 迅速停止使用GPT-6.3,Astra,GPT-6.1 Sol和Claude Opus 5.5(根据基准证明)的有害过度防御码",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 31,
+      "observed_days": 1
+    }
+  ],
+  "updates": [
+    {
+      "id": "1113573066",
+      "name": "hugohe3/ppt-master",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "stars": 86530,
+      "category": "AI 智能体",
+      "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
+      "description_zh": "AI将文档或话题变成真实的,原生的PowerPoint甲板——带有原生外形,过渡和动画,数据备份图表和按需表格,语音说明,以及支持您自己的.pptx模板. * 雨果贺",
+      "reason": "发布大版本 v8.1.0",
+      "new_project": false,
+      "growth": null,
+      "observed_days": null,
+      "update": true,
+      "release_note_zh": "本功能发布升级了视觉故事的讲解,可编辑的多镜头组成,本土PowerPoint图片/文本效果,多语言的排版配对,内置的洗涤成分研究,以及PPTX布局学习——通过多模型图像丰富的基准(Gemini Neon XHigh,双子英雄XHigh,DeepSeek-Flash,和Kimi-K3.2-Flash)验证. □视觉意向、组成研究与PPTX布局学习 - ** \" 目标对图 \" 视觉规划(`视觉-intent.md ' )**:为快速模式和 \" 指导模式 \" 增加了一个紧凑的外包前规划合同",
+      "release": {
+        "tag": "v8.1.0",
+        "url": "https://github.com/hugohe3/ppt-master/releases/tag/v8.1.0",
+        "published": "2026-12-23"
+      }
+    }
+  ]
+}
