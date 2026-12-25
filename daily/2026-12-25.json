@@ -1,0 +1,81 @@
+{
+  "schema": 2,
+  "date": "2026-12-25",
+  "digest_id": "2e6a52abf57cf95f",
+  "projects": [
+    {
+      "id": "136202695",
+      "name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "stars": 30065,
+      "category": "AI 智能体",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "description_zh": "用于智能体的开源AI工程平台,LLMS,和ML模型. ML流使各种大小的团队能够调试,评价,监测,并优化生产质量的AI应用,同时控制成本和管理对模型和数据的访问.",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 607,
+      "observed_days": 1
+    },
+    {
+      "id": "1482841898",
+      "name": "synvia-corp/Open-Higgsfield",
+      "url": "https://github.com/synvia-corp/Open-Higgsfield",
+      "stars": 707,
+      "category": "AI 智能体",
+      "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+      "description_zh": "希格斯菲尔德的免费,开源替代品:AI图像,视频和音频工作室有240+型号(种子,克林克,Veo,FLUX,Wan,MiniMax),AI 智能体,Ads/Shorts工作室,CLI + MCP. 自作自受或用自作自作自受的GPU来跑. 麻省理工学院.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 301,
+      "observed_days": 1
+    },
+    {
+      "id": "1464974957",
+      "name": "modelgo/dsh-modelgo-provider",
+      "url": "https://github.com/modelgo/dsh-modelgo-provider",
+      "stars": 1021,
+      "category": "大模型工具",
+      "description": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
+      "description_zh": "DeepSeek Harness(dsh)的ModelGo供应商:dsh模型拾取器中的ModelGo聊天模式,有一键.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 235,
+      "observed_days": 1
+    },
+    {
+      "id": "1507829732",
+      "name": "paul-wallac3470/dspy",
+      "url": "https://github.com/paul-wallac3470/dspy",
+      "stars": 213,
+      "category": "知识库 / RAG",
+      "description": "For developers building LLM applications, DSPy is a framework that compiles declarative pipelines into optimized prompts and weights.",
+      "description_zh": "对于开发者构建LLM应用,DSPy是一个将声明式管道编译为优化的提示和权重的框架.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 142,
+      "observed_days": 1
+    }
+  ],
+  "updates": [
+    {
+      "id": "1134426800",
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "stars": 54915,
+      "category": "AI 编程",
+      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description_zh": "3,946+可再使用的AI 智能体技能用于克洛德代码,Codex,Cursor和双子座CLI. AAS Core增加了本地目录发现,代理主选择和计划预览. CLI,MCP和插件.",
+      "reason": "发布大版本 v23.3.0",
+      "new_project": false,
+      "growth": null,
+      "observed_days": null,
+      "update": true,
+      "release_note_zh": "^ [23.3.0] - 2026-12-24 - \"从故事板到最终剪接\". 计划一部短片,将粗剪成可编辑的时间表,并放置字幕供观众阅读. 这一发布增加了21个技能,共计3,946个,并引入了本地AAS Core的可选更新通知. 新技能 - 计划拍摄和与 \" 电影制作 \" 对话,用 \" kling-cli \" 或 \" studoruter \" 制作剪辑,用 \" 3dstudio-ai-rest \" (#3541、#3561、#3551、#3542)制作建筑图景。 - 将粗略的切口带入一个带有`Astra-edl-to-resolve-premiore'的编辑器,并保持标题远离玩家控制",
+      "release": {
+        "tag": "v23.3.0",
+        "url": "https://github.com/sickn33/agentic-awesome-skills/releases/tag/v23.3.0",
+        "published": "2026-12-24"
+      }
+    }
+  ]
+}
