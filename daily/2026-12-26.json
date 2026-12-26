@@ -1,0 +1,73 @@
+{
+  "schema": 2,
+  "date": "2026-12-26",
+  "digest_id": "f84ae02af5463aeb",
+  "projects": [
+    {
+      "id": "1504335604",
+      "name": "thom-heinrich/piratecontextprotocol",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "stars": 934,
+      "category": "AI 智能体",
+      "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+      "description_zh": "链接是您需要的连接 LLM 到你控制的一切。 这就是五氯苯酚的前提(《全氟辛烷磺酸环境议定书》)。 没有插件、 SDK 或供应商批准 。 PCP写到GET(我们知道这是邪恶的), 因为打开链接几乎是每个AI剂所能做的一件事. 由汤姆·海因里希创作.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 151,
+      "observed_days": 1
+    },
+    {
+      "id": "1507858237",
+      "name": "erfanzar/inferrax",
+      "url": "https://github.com/erfanzar/inferrax",
+      "stars": 798,
+      "category": "大模型工具",
+      "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "description_zh": "独立 Rust + Metal 4.1 LLM 推论和Apple Silicon的服务引擎——在~23 GiB RAM中运行95B MoE模型",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 121,
+      "observed_days": 1
+    },
+    {
+      "id": "1140843380",
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "stars": 87607,
+      "category": "AI 智能体",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "description_zh": "#1代理社交搜索引擎. AI 智能体技能,通过Reddit,X,YouTube,TikTok,HN,Polymarket & 15+来源研究任何话题.",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 245,
+      "observed_days": 1
+    },
+    {
+      "id": "1480475486",
+      "name": "sfumato-ai/seppia",
+      "url": "https://github.com/sfumato-ai/seppia",
+      "stars": 1173,
+      "category": "大模型工具",
+      "description": "Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B, Qwen3.6-35B-A3B, NemoChonk-Nano-95B-A7B, Muse-Glimmer-1.5-30B & Inkling-2-Mini — 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native MTP), 1M context + Vision on one 24 GiB GPU, zero Python",
+      "description_zh": "纯金属 C++20/CUDA LLM推论 Qwen4-35B-A3B, Quen3.6-35B-A3B, NemoChonk-Nano-95B-A7B, Muse-Glimer-1.5-30B & Inkling-2-Mini – 718 tok/s 直播聊天(906 tok/s代码DFlash2, 787 tok/s 土著 MTP), 1M上下文+视野 1 24 GPU, 0 Python",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 53,
+      "observed_days": 1
+    },
+    {
+      "id": "1507862486",
+      "name": "LukmanDelgado/promptfoo",
+      "url": "https://github.com/LukmanDelgado/promptfoo",
+      "stars": 269,
+      "category": "知识库 / RAG",
+      "description": "Promptfoo; LLM evaluation and red-teaming CLI; test suites, assertion scoring, side-by-side model comparison, vulnerability scans. Developers and AI safety teams.",
+      "description_zh": "Expoinfoo; LLM 评价和红色组合式CLI; 测试套件,断言评分,侧面模型比较,脆弱性扫描. 开发者和AI安全团队.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 62,
+      "observed_days": 1
+    }
+  ],
+  "updates": []
+}
