@@ -1,0 +1,68 @@
+{
+  "schema": 2,
+  "date": "2026-12-27",
+  "digest_id": "1f74ec76ca2f10d8",
+  "projects": [
+    {
+      "id": "1507798467",
+      "name": "OnlyTerp/TerpPilot",
+      "url": "https://github.com/OnlyTerp/TerpPilot",
+      "stars": 586,
+      "category": "AI 智能体",
+      "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+      "description_zh": "跟你的电脑谈谈 其余的都一样 使用您的 Windows 应用程序的开源语音助理 。",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 213,
+      "observed_days": 1
+    },
+    {
+      "id": "1507881553",
+      "name": "rawilliams486/langfuse-evals",
+      "url": "https://github.com/rawilliams486/langfuse-evals",
+      "stars": 409,
+      "category": "知识库 / RAG",
+      "description": "Runs LLM evaluations, scores and experiment comparisons across prompts and datasets with Langfuse Evals.",
+      "description_zh": "与Langfuse Evals进行LLM评价,分数和实验比较,在提示和数据集之间进行比较.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 155,
+      "observed_days": 1
+    },
+    {
+      "id": "1507837581",
+      "name": "owllogiclong07/deepeval",
+      "url": "https://github.com/owllogiclong07/deepeval",
+      "stars": 408,
+      "category": "知识库 / RAG",
+      "description": "For AI engineers evaluating LLM outputs, Deepeval is the Python library that scores responses with tests and grading rubrics.",
+      "description_zh": "对于评价LLM输出的AI工程师来说,Deepeval是Python库,它用测试和分级标注来评分回复.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 152,
+      "observed_days": 1
+    }
+  ],
+  "updates": [
+    {
+      "id": "1010318950",
+      "name": "SWE-agent/mini-swe-agent",
+      "url": "https://github.com/SWE-agent/mini-swe-agent",
+      "stars": 10927,
+      "category": "AI 智能体",
+      "description": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!",
+      "description_zh": "解决 GitHub 问题的100行 AI 智能体 或帮助您执行命令 。 绝对简单,没有庞大的配置,没有巨大的单曲——但是在SWE-bench上得分大于74%!",
+      "reason": "发布大版本 v3.1.0",
+      "new_project": false,
+      "growth": null,
+      "observed_days": null,
+      "update": true,
+      "release_note_zh": "# 改变什么 # 位于窗口90%的上下文窗口收缩现在是默认值 。 * 成就(代理):默认情况下由@klieret在https://github.com/SWE-agent/mini-swe-agent/pull/1125中压缩上下文 * 成就(模型):通过@klieret在https://github.com/SWE-agent/mini-swe-agent/pull/1124中从模型中获取上下文窗口 * Ci:由@kliet在https://github.com/SWE-agent/mini-swe-agent/pull/1126中加入上下文_窗口。 页:1",
+      "release": {
+        "tag": "v3.1.0",
+        "url": "https://github.com/SWE-agent/mini-swe-agent/releases/tag/v3.1.0",
+        "published": "2026-12-18"
+      }
+    }
+  ]
+}
