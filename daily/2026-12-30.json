@@ -1,0 +1,81 @@
+{
+  "schema": 2,
+  "date": "2026-12-30",
+  "digest_id": "13f89dbacf698961",
+  "projects": [
+    {
+      "id": "1511521243",
+      "name": "AliSharjeell/BUADive",
+      "url": "https://github.com/AliSharjeell/BUADive",
+      "stars": 993,
+      "category": "AI 智能体",
+      "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+      "description_zh": "超快计算机使用代理建于Rust. 一边说话一边工作 改变你的想法 中途任务",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 369,
+      "observed_days": 1
+    },
+    {
+      "id": "850267588",
+      "name": "78/xiaozhi-esp32",
+      "url": "https://github.com/78/xiaozhi-esp32",
+      "stars": 35369,
+      "category": "大模型工具",
+      "description": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
+      "description_zh": "面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 88,
+      "observed_days": 1
+    },
+    {
+      "id": "1186559664",
+      "name": "Companion-Inc/feynman",
+      "url": "https://github.com/Companion-Inc/feynman",
+      "stars": 11010,
+      "category": "AI 智能体",
+      "description": "The open source AI research agent.",
+      "description_zh": "开源AI研究代理.",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 90,
+      "observed_days": 1
+    },
+    {
+      "id": "1177608268",
+      "name": "wanshuiyin/Auto-claude-code-research-in-sleep",
+      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "stars": 21470,
+      "category": "AI 编程",
+      "description": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.",
+      "description_zh": "ARIS QQ(Auto-Research-in-Sleep)——用于自主ML研究的轻量级Markdown只限技能:跨模型审查循环,想法发现,以及实验自动化. 没有框架,没有锁定——与Claude Code,Codex,OpenClaw或任何LLM代理合作.",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 55,
+      "observed_days": 1
+    }
+  ],
+  "updates": [
+    {
+      "id": "633262635",
+      "name": "onyx-dot-app/onyx",
+      "url": "https://github.com/onyx-dot-app/onyx",
+      "stars": 33967,
+      "category": "知识库 / RAG",
+      "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
+      "description_zh": "开源 AI 平台 - AI Chat 具有高级功能,可与每个 LLM 工作",
+      "reason": "发布大版本 v6.0.4",
+      "new_project": false,
+      "growth": null,
+      "observed_days": null,
+      "update": true,
+      "release_note_zh": "查看下载此版本并安装的资产 。 # 改变什么 # *固定(permission-sync):用旧表统计(#20595)保持分组同步快速清理,由@onyx-cherry-pick[bot]在https://github.com/onyx-dot-app/onyx/pul/20596中发布v6. ** Full Changelog **:https://github.com/onyx-dot-app/onyx/compare/v6.0.3....v6.0.4 互联网档案馆的存檔,存档日期2013-12-22.",
+      "release": {
+        "tag": "v6.0.4",
+        "url": "https://github.com/onyx-dot-app/onyx/releases/tag/v6.0.4",
+        "published": "2026-12-29"
+      }
+    }
+  ]
+}
