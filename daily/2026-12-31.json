@@ -1,0 +1,68 @@
+{
+  "schema": 2,
+  "date": "2026-12-31",
+  "digest_id": "5b35d4d9c3b7c01d",
+  "projects": [
+    {
+      "id": "1508093190",
+      "name": "sherwinvishesh/bungee",
+      "url": "https://github.com/sherwinvishesh/bungee",
+      "stars": 855,
+      "category": "AI 智能体",
+      "description": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+      "description_zh": "您可以倒带的开源桌面代理 。 说工作,看它完成 在你的应用程序,把它回来。",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 149,
+      "observed_days": 1
+    },
+    {
+      "id": "1507860897",
+      "name": "deshmukhsheng74/koboldcpp",
+      "url": "https://github.com/deshmukhsheng74/koboldcpp",
+      "stars": 575,
+      "category": "知识库 / RAG",
+      "description": "Koboldcpp; single-file GGUF LLM inference engine for Windows and Linux; quantized model loading, CPU and GPU offload, OpenAI-compatible API server. Local AI hobbyists and developers.",
+      "description_zh": "Koboldcpp;用于Windows和Linux的单文件 GGUF LLM 推论引擎;定量模型加载,CPU和GPU卸载,OpenAI兼容的API服务器. 本地AI爱好者和开发者.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 79,
+      "observed_days": 1
+    },
+    {
+      "id": "1507880049",
+      "name": "Gunesmonica86/milvus",
+      "url": "https://github.com/Gunesmonica86/milvus",
+      "stars": 581,
+      "category": "知识库 / RAG",
+      "description": "For ML engineers building vector search, Milvus is the open-source database that stores and indexes embeddings for similarity queries.",
+      "description_zh": "对于ML工程师构建矢量搜索,Milvus是用于存储类似性查询的嵌入和索引的开源数据库.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 76,
+      "observed_days": 1
+    }
+  ],
+  "updates": [
+    {
+      "id": "1490907058",
+      "name": "Jonnyhlkw/muse-xkit",
+      "url": "https://github.com/Jonnyhlkw/muse-xkit",
+      "stars": 878,
+      "category": "AI 智能体",
+      "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+      "description_zh": "AI 智能体的免费,免登录的X工具包:阅读帖子和评论,以5种语言搜索X,跟踪趋势与热点列表. 没有 API 键, 没有 cookie —— 只有 Python stdlib 。",
+      "reason": "发布大版本 v3.1.0",
+      "new_project": false,
+      "growth": null,
+      "observed_days": null,
+      "update": true,
+      "release_note_zh": "搜索多一条腿，批量读帖不再一条一条等。 五项更新，全部配对实测过门才进版。 新增 Parallel 免 Key 搜索腿（默认开） Parallel 托管 Search MCP 匿名可用，不用账号不用 Key。 查询经本机 Tor 发往 Parallel，只发公开搜索词；敏感查询设 XKIT_PARALLEL=0 关闭。 没有 Tor 时降级直连并明示。 结果带发布日期与摘录，status 新增 parallel-search 探针。 隔离配对实测 8 个查询：结果中位 11.5 条涨到 21 条，耗时中位 22.2 秒降到 20.2 秒。 XKIT_PARALLEL_API_KEY 可选，抬匿名限流。 batch 批量读帖有界并发 原来最多 100 条链接严格串行、每条间隔 0.5 秒。 现在默认 4 路并发，--concurrency 或 XKIT_BATCH_CONCURRENCY 可调（钳制 1..12），结果按输入原序输出，单条失败隔离不变。 --concurrency 1 回到旧串行加 --delay 限速。 配对实测 8 对、12 条含失败与异常：中位 10.45 秒降到 1.33 秒，快 87%，输出与串行版逐字一致。 search-users 早停修真 慢腿不再拖住整条命令，超时不再崩。 查账号该早停就早停。",
+      "release": {
+        "tag": "v3.1.0",
+        "url": "https://github.com/Jonnyhlkw/muse-xkit/releases/tag/v3.1.0",
+        "published": "2026-12-30"
+      }
+    }
+  ]
+}
