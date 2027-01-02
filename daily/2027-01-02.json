@@ -1,0 +1,68 @@
+{
+  "schema": 2,
+  "date": "2027-01-02",
+  "digest_id": "f7738a136c5bcea7",
+  "projects": [
+    {
+      "id": "1511747999",
+      "name": "lusor-ai/phone-cli",
+      "url": "https://github.com/lusor-ai/phone-cli",
+      "stars": 710,
+      "category": "AI 智能体",
+      "description": "Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.",
+      "description_zh": "从命令行或MCP控制真iPhone(iOS 27+,0 Xcode)和Android.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 172,
+      "observed_days": 1
+    },
+    {
+      "id": "897268988",
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "stars": 29435,
+      "category": "大模型工具",
+      "description": "The Open Standard for Generative UI",
+      "description_zh": "Generative UI 开放标准",
+      "reason": "近期仍活跃，已获得较多关注",
+      "new_project": false,
+      "growth": 264,
+      "observed_days": 1
+    },
+    {
+      "id": "1507871374",
+      "name": "Johngoel2000/ragas",
+      "url": "https://github.com/Johngoel2000/ragas",
+      "stars": 678,
+      "category": "知识库 / RAG",
+      "description": "Ragas is an evaluation framework for LLM applications that scores retrieval and generation quality against test datasets.",
+      "description_zh": "Ragas是LLM应用的评价框架,根据测试数据集对检索和生成质量进行评分.",
+      "reason": "近期创建，值得发现的新项目",
+      "new_project": true,
+      "growth": 98,
+      "observed_days": 1
+    }
+  ],
+  "updates": [
+    {
+      "id": "997390194",
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars": 34254,
+      "category": "AI 智能体",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "description_zh": "红队自动打包代理",
+      "reason": "发布大版本 v3.0.0",
+      "new_project": false,
+      "growth": null,
+      "observed_days": null,
+      "update": true,
+      "release_note_zh": "# 霸天虎对3.0.0 □ 重点 - OSS发射装置现在启动Rust Quantum代理运行时间。 终端CLI是支持的OSS接口;遗留的网络仪表板已被移除. - OpenShell 0.1.15 运行通过认证的网关。 遗留下来的 \" 沙盒 \" 服务和 \" SANDBOX_URL \" 配置已被删除。 - Artifact写作,中断模型答复,取消报告有额外的保障。 □ 打破更改和升级范围 此项释放适用于**新设施**。 现有的 v2.2.2 对话不会在 v3 中自动恢复. 保留",
+      "release": {
+        "tag": "v3.0.0",
+        "url": "https://github.com/BitterSecurity/Decepticon/releases/tag/v3.0.0",
+        "published": "2027-01-01"
+      }
+    }
+  ]
+}
